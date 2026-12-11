@@ -1,0 +1,8 @@
+
+path: /Users/viktoriahimocka/Desktop/fire_extinguisher_research/dataset/dataset_final
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: fire_extinguisher

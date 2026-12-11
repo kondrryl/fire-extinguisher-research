@@ -44,3 +44,23 @@ Thumbs.db
 .vscode/
 centralized/data_test.yaml
 local/trained_models*.json
+
+dataset.v2/
+dataset_combined/
+
+# Version 2: datasets and local client data
+ver2/dataset.v2/
+ver2/dataset_combined/
+ver2/local/data/
+
+# Version 2: keep only comparison charts
+ver2/results/*
+!ver2/results/charts/
+ver2/results/charts/*
+!ver2/results/charts/*.png
+
+# Temporary PDF rendering files
+ver2/tmp/
+
+# Version 1: local client datasets
+ver1/local/data/

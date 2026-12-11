@@ -1,0 +1,9 @@
+path: D:/fire_extinguisher_research/results/federated/detection/data/client_1/round_4
+
+train: images/train
+val: D:/fire_extinguisher_research/dataset/dataset_final/images/val
+test: D:/fire_extinguisher_research/dataset/dataset_final/images/test
+
+nc: 1
+names:
+  0: fire_extinguisher
